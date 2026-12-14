@@ -1,0 +1,11 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+:root{--bg:243 247 247;--surface:255 255 255;--ink:11 37 51;--muted:90 112 122;--line:219 229 231;--primary:15 92 102;--primary-ink:255 255 255;--emerald:16 150 107;--cyan:109 214 224;--danger:200 40 61}
+.dark{--bg:8 22 28;--surface:15 34 42;--ink:232 242 244;--muted:150 176 184;--line:33 58 68;--primary:94 205 214;--primary-ink:6 28 34;--emerald:52 211 153;--cyan:34 120 134;--danger:248 113 113}
+body{@apply bg-bg text-ink font-sans antialiased}
+:focus-visible{outline:3px solid rgb(var(--primary));outline-offset:2px;border-radius:6px}
+@layer components{
+.btn{@apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-3 font-semibold transition active:scale-[.98]}
+.btn-primary{@apply btn bg-primary text-primary-ink hover:opacity-90}
+.btn-outline{@apply btn border border-line bg-surface hover:bg-line/40}
+.input{@apply w-full rounded-xl border border-line bg-surface px-4 py-3 outline-none transition focus:border-primary focus:ring-4 focus:ring-primary/20}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
